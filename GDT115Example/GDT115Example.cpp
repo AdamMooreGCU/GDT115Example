@@ -12,7 +12,7 @@ int main()
 {
     // Seed for random number generation
     srand(static_cast<unsigned>(time(0)));
-    std::cout << "Hello World!\n";
+    std::cout << "Hello World!!\n";
     // Create player
     std::cout << "Enter your player's name:";
     std::string playerName;
