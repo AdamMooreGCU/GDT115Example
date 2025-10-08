@@ -6,6 +6,7 @@
 //AddItem(&exampleItem);
 void Player::AddItem(Item* item)
 {
+	// Imagine i wrote the code to implement this here.
 }
 
 void Player::UseItem(Item* item)
